@@ -1,0 +1,11 @@
+secrets.json
+.venv/
+uv.lock
+kokoro_af_heart.wav
+kokoro_af_sarah.wav
+kokoro-v1.0.onnx
+voices-v1.0.bin
+.python-version
+model_quantized.onnx
+
+*.pyc
